@@ -1,0 +1,29 @@
+# OS & Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.iml
+
+# Flutter / Dart / Android
+foresta_app/.dart_tool/
+foresta_app/.flutter-plugins
+foresta_app/.flutter-plugins-dependencies
+foresta_app/.packages
+foresta_app/build/
+foresta_app/android/.gradle/
+foresta_app/android/local.properties
+foresta_app/ios/Pods/
+*.apk
+*.aab
+
+# CodeIgniter 4 / PHP
+foresta_api/vendor/
+foresta_api/.env
+foresta_api/writable/cache/*
+foresta_api/writable/logs/*
+foresta_api/writable/session/*
+foresta_api/writable/debugbar/*
+!foresta_api/writable/cache/index.html
+!foresta_api/writable/logs/index.html
+!foresta_api/writable/session/index.html
